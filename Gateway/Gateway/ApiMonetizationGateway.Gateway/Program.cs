@@ -206,3 +206,6 @@ app.UseMiddleware<RateLimitingMiddleware>();
 await app.UseOcelot();
 
 app.Run();
+
+// Expose Program for WebApplicationFactory in tests
+public partial class Program { }
